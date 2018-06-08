@@ -24,3 +24,12 @@ Abrimos la ruta
 ejecutamos
 
 `python.exe -m pip install psutil`
+
+ahora tenemos que hacer que cuando se inicie el sistema se inicie junto a el Glances, ya que si no tendríamos que hacerlo manualmente, hay que localizar el archivo "glances.exe", podemos hacer como antes para localizar el "python.exe" y buscar en el disco C, solo tenemos que crear un acceso directo a ese ejecutable en la carpeta de inicio de Windows
+
+C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
+
+si lo ejecutamos tal cual el archivo "glances.exe" se arranca el servicio y ya estaría funcionando, ahora bien si quires ver los datos que muestra en web tienes que ejecutar con el argumento -w para que funcione como servidor web
+
+`glances.exe -w`
+
