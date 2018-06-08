@@ -12,6 +12,10 @@ ejecutamos
 
 `pip install glances`
 
+instalamos las librerias
+
+`pip install glances[action,browser,cloud,cpuinfo,chart,docker,export,folders,gpu,ip,raid,snmp,web,wifi]`
+
 ## 3. Instalacion de psutil
 Abrimos la ruta
 
