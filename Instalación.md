@@ -16,6 +16,8 @@ instalamos las librerias
 
 `pip install glances[action,browser,cloud,cpuinfo,chart,docker,export,folders,gpu,ip,raid,snmp,web,wifi]`
 
+se pueden personalizar las librerias que quieres utilizar, por ejemplo la de "docker" si no vas a utilizarla puedes quitarla.
+
 ## 3. Instalacion de psutil
 Abrimos la ruta
 
