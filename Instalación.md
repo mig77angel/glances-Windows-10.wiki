@@ -29,7 +29,9 @@ ahora tenemos que hacer que cuando se inicie el sistema se inicie junto a el Gla
 
 C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
 
-si lo ejecutamos tal cual el archivo "glances.exe" se arranca el servicio y ya estaría funcionando, ahora bien si quires ver los datos que muestra en web tienes que ejecutar con el argumento -w para que funcione como servidor web
+ejecutamos el archivo y nos genera un servidor web con los datos que muestra en mi caso en el puerto 61209
 
-`glances.exe -w`
+`glances.exe`
+
+abrimos el navegador de internet y escribimos 127.0.0.1:61209 y ya podemos ver los datos que nos muestra de nuestro sistema
 
