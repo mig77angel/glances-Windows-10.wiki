@@ -10,11 +10,11 @@ Abrimos una consola, escribiendo "cmd" en la busqueda de windows te aparece como
 
 ejecutamos
 
-`pip install glances`
+`python.exe -m pip install glances`
 
 instalamos las librerias
 
-`pip install glances[action,browser,cloud,cpuinfo,chart,docker,export,folders,gpu,ip,raid,snmp,web,wifi]`
+`python.exe -m pip install glances[action,browser,cloud,cpuinfo,chart,docker,export,folders,gpu,ip,raid,snmp,web,wifi]`
 
 se pueden personalizar las librerias que quieres utilizar, por ejemplo la de "docker" si no vas a utilizarla puedes quitarla.
 
