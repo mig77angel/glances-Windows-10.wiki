@@ -35,3 +35,4 @@ ejecutamos el archivo y nos genera un servidor web con los datos que muestra en 
 
 abrimos el navegador de internet y escribimos 127.0.0.1:61209 y ya podemos ver los datos que nos muestra de nuestro sistema
 
+entrando en la direccion del servidor http://IP:PUERTO/api/2/all vemos todos los datos que nos ofrece el servidor
