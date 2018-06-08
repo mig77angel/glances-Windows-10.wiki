@@ -1,0 +1,9 @@
+# Glances para Windows 10
+## 1. Instalacion de Python
+Glances realmente 
+Primero tenemos que instalar Python en el sistema si no lo tenemos instalado ya, vamos a la pagina https://www.python.org/ y nos descargamos el instalador, voy a usar la ultima versión disponible, que en este momento es la [3.6.5](https://www.python.org/ftp/python/3.6.5/python-3.6.5.exe), realmente no se si funcionará con alguna otra versión de Python, como la 2.7, seguro que en su [documentación](https://glances.readthedocs.io/en/latest/index.html) esta todo explicado.
+
+Despues de instalarlo hay que reiniciar el sistema.
+## 2. Instalacion de Glances
+Despues de tener el ordenador reiniciado nos vamos a la ruta C:\Users\<USER>\AppData\Local\Programs\Python\Python36-32, si no está en esa ruta haced una búsqueda en el disco C del archivo "python.exe", cuando lo tengais localizado hay que copiar la ruta en la que está.
+Abrimos una consola, escribiendo "cmd" en la busqueda de windows te aparece como "Símbolo del sistema"
