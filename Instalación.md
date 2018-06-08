@@ -9,3 +9,8 @@ Despues de tener el ordenador reiniciado nos vamos a la ruta C:\Users\<USER>\App
 Abrimos una consola, escribiendo "cmd" en la busqueda de windows te aparece como "Símbolo del sistema" y te aparece la ruta del usuario actual, escribimos "cd.." y le damos a intro, repetimos y ya estamos en la ruta "C:\", ahora escribimos "cd C:\Users\<USER>\AppData\Local\Programs\Python\Python36-32" y estaremos en la ruta donde esta "python.exe" que deberia ser: "C:\Users\<USER>\AppData\Local\Programs\Python\Python36-32", si no es exactamente igual no pasa nada, ya que cambia según que versión de Windows uses
 
 ## 3. Instalacion de psutil
+Abrimos la ruta
+
+ejecutamos
+
+`python.exe -m pip install psutil`
